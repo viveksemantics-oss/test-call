@@ -1,0 +1,5 @@
+name,phone,email,company,designation,address,lead_source,priority
+James Bond,007007007,james.bond@mi6.gov.uk,MI6,Secret Agent,London UK,Cold Outreach,high
+Sherlock Holmes,9999999999,sherlock@221b.co.uk,Private Detective Agency,Consulting Detective,221B Baker St London,Referral,high
+Tony Stark,1234567899,tony@starkindustries.com,Stark Industries,CEO,Malibu CA,Website,medium
+Peter Parker,4567890123,peter.parker@dailybugle.com,Daily Bugle,Photographer,Queens NY,Partner,low
